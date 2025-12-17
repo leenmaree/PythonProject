@@ -1,0 +1,5 @@
+Customer's name:sarah,Customer's phone: 125,Medicine Name:lll,Quantity:45,Cost:180.0
+Customer's name:leen,Customer's phone: 456,Medicine Name:lll,Quantity:1,Cost:4.0
+Customer's name:fatima,Customer's phone: 789,Medicine Name:lll,Quantity:2,Cost:8.0
+Customer's name:hhh,Customer's phone: 4566,Medicine Name:lll,Quantity:1,Cost:8.0
+Customer's name:sarah,Customer's phone: 123,Medicine Name:lll,Quantity:4,Cost:32.0

@@ -1,0 +1,4 @@
+Name:Amoxicillin,Quantity:7,Price:4.0,Expiry Date:2027-02-09,Category:yyy,Cost Price:7
+Name:Paracetamol,Quantity:45,Price:88,Expiry Date:2026-02-06,Category:fff,Cost Price:8
+Name:Ibuprofen,Quantity:2,Price:8.0,Expiry Date:2025-09-03,Category:ppp,Cost Price:5
+Name:Acamol,Quantity:200,Price:20,Expiry Date2025-8-9,Category:dfgh,Cost Price:10

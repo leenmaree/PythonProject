@@ -1,0 +1,6 @@
+2026-06-15 10:15:30,Name:John,Phone:5551234,Medicine:Amoxicillin,Quantity:10,Price:12.5,Cost:125.00
+2027-01-20 14:30:45,Name:Emily,Phone:5555678,Medicine:Paracetamol,Quantity:5,Price:8.75,Cost:43.75
+2029-11-05 09:45:12,Name:Michael,Phone:5559012,Medicine:Ibuprofen,Quantity:15,Price:9.99,Cost:149.85
+2026-06-15 10:15:30,Name:John,Phone:5551234,Medicine:Amoxicillin,Quantity:17,Price:12.5,Cost:125.00
+2027-01-20 14:30:45,Name:Emily,Phone:5555678,Medicine:Paracetamol,Quantity:2,Price:8.75,Cost:43.75
+2029-11-05 09:45:12,Name:Michael,Phone:5559012,Medicine:Ibuprofen,Quantity:100,Price:9.99,Cost:149.85
